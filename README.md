@@ -20,6 +20,10 @@ Simulación de una red de cuatro intersecciones semaforizadas en la que cada con
 
 - **Presentación final (incluye videos y gráficas):** [Presentación final – Reto SEMEX Q-Learning](https://canva.link/f56z2pvys8rqcft)
 
+## Link del collab
+
+- **Codigo Collab:** [Google Collab](https://colab.research.google.com/drive/1PVsKLA9gQf9D2iAyc5fYEMmZy-CH8Fmn?usp=sharing)
+
 ---
 
 ## Descripción de la solución
