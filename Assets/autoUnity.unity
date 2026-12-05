@@ -383,6 +383,10 @@ MonoBehaviour:
   largoAuto: 0.9
   giroModelo: 0
   colorearPorEstado: 0
+  prefabSemaforo: {fileID: 3699465781959371678, guid: 07f2eef81f07e1747a6d3c5edd6d6d3d, type: 3}
+  alturaSemaforo: 1.5
+  giroSemaforo: 0
+  tamanoBola: 1.2
   generarEdificios: 1
   prefabsEdificios:
   - {fileID: 6372568766312688739, guid: e37815bb2cd5e6847801f4b64dcf3cc3, type: 3}
@@ -394,11 +398,13 @@ MonoBehaviour:
   - {fileID: 2836469166855407479, guid: 6c65d99959391d64ab76ad5bac820184, type: 3}
   semilla: 1
   tamanoLote: 7
-  separacion: 1
-  margenCalle: 1.5
+  separacion: 0.5
+  margenCalle: 0.5
   alturaMax: 8
-  probLote: 0.9
-  girarAleatorio: 1
+  probLote: 1
+  orientarHaciaCalle: 1
+  giroEdificio: 0
+  girarAleatorio: 0
 --- !u!4 &2131470827
 Transform:
   m_ObjectHideFlags: 0
