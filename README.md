@@ -47,19 +47,14 @@ Simulación de una red de cuatro intersecciones semaforizadas en la que cada con
 ```
 Automoviles_Unity/
 ├── README.md
+├── Reporte final Sistemas Multiagentes.pdf   # Reporte final del reto
 ├── Python/
-│   ├── RetoQLearning.ipynb        # Simulación, Q-Learning, gráficas y exportación a Unity
-│   └── unity_socket_bridge.py     # Envío en tiempo real Python → Unity por socket
+│   └── RetoQLearning.ipynb        # Simulación, Q-Learning, gráficas y exportación a Unity
 ├── Assets/
 │   ├── autoUnity.unity            # Escena principal: reproduce simulaciones .json
-│   ├── Scenes/SampleScene.unity   # Escena con servidor TCP (conexión en tiempo real)
 │   ├── SimulacionReproductor.cs   # Lee el .json y anima vehículos y semáforos
-│   ├── Scripts/TCPIPServerAsync.cs# Servidor TCP que recibe los pasos desde Python
 │   ├── CamaraLibre.cs             # Cámara libre
 │   └── simulacion_*.json          # Simulaciones generadas (Q-Learning y tiempos fijos)
-├── UnityPackage/                  # Paquete .unitypackage del proyecto
-├── Resultados/                    # Gráficas y tablas de resultados
-├── Documentos/                    # Reporte final y presentación en PDF
 ├── Packages/
 └── ProjectSettings/
 ```
@@ -72,11 +67,11 @@ Automoviles_Unity/
 pip install agentpy seaborn numpy matplotlib
 ```
 
-**Unity:** (Unity 6) o compatible.
+**Unity:** 6000.5.7f1 (Unity 6).
 
 ## Ejecución del componente computacional
 
-1. Abrir `Python/RetoQLearning.ipynb` en Jupyter.
+1. Abrir el notebook en [Google Colab](https://colab.research.google.com/drive/1PVsKLA9gQf9D2iAyc5fYEMmZy-CH8Fmn?usp=sharing) (o subir `Python/RetoQLearning.ipynb` a Colab).
 2. Ejecutar las celdas en orden (*Entorno de ejecución → Ejecutar todas*):
    - **Secciones 2–8:** instalación de dependencias, parámetros, mapa, agentes y modelo.
    - **Sección 9:** entrenamiento de Q-Learning (40 episodios).
@@ -86,19 +81,13 @@ pip install agentpy seaborn numpy matplotlib
 
 ## Importar y ejecutar en Unity
 
-**Opción A: paquete**
-1. Crear un proyecto 3D nuevo en Unity 6.
-2. *Assets → Import Package → Custom Package…* y seleccionar el archivo de `UnityPackage/`.
-3. Abrir la escena `Assets/autoUnity.unity` y presionar **Play**.
-
-**Opción B: clonar el repositorio**
 1. `git clone https://github.com/aangel2000/Automoviles_Unity.git`
 2. En Unity Hub: *Add → Add project from disk* y seleccionar la carpeta `Automoviles_Unity`.
 3. Abrir `Assets/autoUnity.unity` y presionar **Play**.
 
 ## Comunicación entre Python y Unity
 
-1. En el notebook, ejecutar la última celda de la sección 12 (*Simulaciones en .json*). La función `generar_json(...)` corre la simulación con las tablas Q entrenadas y descarga:
+1. En el notebook, ejecutar la celda de la sección 12 que genera las simulaciones para Unity. La función `generar_json(...)` corre la simulación con las tablas Q entrenadas y descarga:
    - `simulacion_poco_trafico.json` (probEntrada = 0.03)
    - `simulacion_mucho_trafico.json` (probEntrada = 0.1)
    - `simulacion_desbalanceado.json` (probEntrada = 0.1, demanda asimétrica)
