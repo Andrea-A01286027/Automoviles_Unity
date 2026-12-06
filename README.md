@@ -11,10 +11,10 @@ Simulación de una red de cuatro intersecciones semaforizadas en la que cada con
 |---|---|
 | Jaime Alonso Vazquez Lozano | A00842025 |
 | Juan Pablo Castro Magaña | A00842466 |
-| Oscar Sanchez Garcia | A0 |
+| Oscar Sanchez Garcia | A01178771  |
 | Miguel Angel Ochoa Gonzalez | A01286717 |
 | Maria Fernanda Dingfelder Borbolla | A0 |
-| Andrea Fernanda Diaz Duran | A0X|
+| Andrea Fernanda Diaz Duran | A01286027 |
 
 ## Presentación final
 
